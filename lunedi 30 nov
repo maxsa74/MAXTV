@@ -625,12 +625,11 @@ https://tgrsardegna-live.akamaized.net/hls/live/2025572/tgrsardegna/tgrsardegna/
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://tgrsicilia-live.akamaized.net/hls/live/2025573/tgrsicilia/tgrsicilia/playlist.m3u8
 
-#EXTINF:-1 group-title="Film" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT260000131_20250121T012628SQUARE.png",Rakuten Sci-Fi
-https://sci-fi-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6430/master.m3u8
+#EXTINF:-1,RAKUTEN TV SCI- FI group-title="Film"
+https://sci-fi-rakuten-tv-it.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6430-playout/74dd3259-84a2-426c-8b20-d9ecda75277c/4.m3u8
 
-#EXTINF:-1 group-title="Film" ,Rakuten Family
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-https://3315fc3e7276420f895e19cf807dbee1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6215/master.m3u8
+#EXTINF:-1 group-title="Film" tvg-id="SamsungFamilyRakutenTv.it",FAMILY RAKUTEN TV
+https://family-rakuten-tv-it.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6215-playout/d85d4950-a6e3-405a-a825-939c86ce5b59/4.m3u8
 
 #EXTINF:-1 group-title="Film" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700004EQ_20260915T041803SQUARE.png",WEDO TV MOVIES
 https://amg00735-amg00735c8-rlaxx-us-4087.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesit-rlaxxus/playlist.m3u8?tag_id=105293&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0231&content_producer_name=Amagi_VideoSolutions_wedotvMoviesIT&content_categories=IAB1-5%2CIAB1%2CIAB1-7&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
