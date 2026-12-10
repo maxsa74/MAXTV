@@ -625,6 +625,9 @@ https://tgrsardegna-live.akamaized.net/hls/live/2025572/tgrsardegna/tgrsardegna/
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://tgrsicilia-live.akamaized.net/hls/live/2025573/tgrsicilia/tgrsicilia/playlist.m3u8
 
+#EXTINF:-1,Rakuten TV Film group-title="Film"
+https://top-movies-rakuten-tv-it.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5984-playout/644b84dc-3110-4a2c-b64b-f444cb89baf1/4.m3u8
+
 #EXTINF:-1,RAKUTEN TV SCI- FI group-title="Film"
 https://sci-fi-rakuten-tv-it.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6430-playout/74dd3259-84a2-426c-8b20-d9ecda75277c/4.m3u8
 
